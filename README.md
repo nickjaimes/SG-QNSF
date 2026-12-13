@@ -77,3 +77,19 @@ This repository is currently a high-level architecture + prototype skeleton, des
 Created by Nicolas E. Santiago
 Safeway Guardian – Saitama, Japan – 2025
 Powered by ChatGPT
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `.gitignore (simple)`
+2. `docs/`
+   - `QNSF_DESIGN.md`
+   - `QNSF_ACTIVATION_PROTOCOL.md`
+   - `QNSF_GLOBAL_DASHBOARD_CONCEPT.md`
+   - `QNSF_GLOBAL_LAYER.md`
+   - `QNSF_NATIONAL_PROSPERITY_INTEGRATION.md`
+   - `QNSF_SG_SAFECOIN_INTEGRATION.md`
+   - `QNSF_TRINITY_EAGLE_INTEGRATION.md`
+3. `qnsf_core_code_skeletons/`
+   - `qnsf/`
